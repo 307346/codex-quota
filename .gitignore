@@ -13,3 +13,6 @@ keystore.properties
 *.apk
 *.log
 .git.bak/
+auth.json
+keystore/
+.kotlin/
